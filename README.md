@@ -1,6 +1,4 @@
-bash
 
-cat > /mnt/user-data/outputs/README.md << 'EOF'
 <h1 align="center">Hey, I'm Roberta 👋</h1>
 
 <p align="center">
@@ -47,7 +45,7 @@ I turn messy data into clear decisions. Currently building at the intersection o
 ### 📫 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roberta-soares-dev/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:seu-email@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:robertasoares.dev@gmail.com)
 
 ---
 
